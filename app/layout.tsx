@@ -11,7 +11,12 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
     return (
         <html lang="en">
-            <body>{children}</body>
+            <body>
+                <header className="header">
+                    <span className="header-title">Simple OAuth App</span>
+                </header>
+                {children}
+            </body>
         </html>
     );
 }
